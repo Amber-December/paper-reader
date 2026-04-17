@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/header.tsx","./src/components/notepanel.tsx","./src/components/pdfviewer.tsx","./src/components/sidebar.tsx","./src/components/uploadarea.tsx","./src/hooks/usepdfparser.ts","./src/types/index.ts","./src/utils/pdfparser.ts","./env.d.ts"],"version":"5.9.3"}
